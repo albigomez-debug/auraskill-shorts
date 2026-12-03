@@ -17,7 +17,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: shorts
+  group: voz-${{ github.event.inputs.carpeta }}
   cancel-in-progress: false
 
 jobs:
@@ -29,7 +29,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
           pip install edge-tts
           python herramientas/voz.py "${{ github.event.inputs.carpeta }}" "${{ github.event.inputs.voz }}" "${{ github.event.inputs.velocidad }}"
       - run: |
