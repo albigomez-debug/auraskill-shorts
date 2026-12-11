@@ -8,7 +8,7 @@ if not os.path.exists(dst):
     os.rename(f"{dst}/src/videos/pimpin50", f"{dst}/src/videos/{slug}")
     r = open(f"{dst}/src/Root.tsx").read().replace("pimpin50", slug).replace("Pimpin50", comp); open(f"{dst}/src/Root.tsx", "w").write(r)
 V = f"{dst}/src/videos/{slug}"
-for fn in ["world.ts", "story.ts", "draws.ts", "sets.ts"]: shutil.copy(f"{T}/dato/{fn}", f"{V}/{fn}")
+for fn in ["world.ts", "story.ts", "draws.ts", "sets.ts"]: shutil.copy(f"{T}/motor/{fn}", f"{V}/{fn}")
 os.makedirs(f"{dst}/public/voz", exist_ok=True)
 subprocess.run([sys.executable, f"{T}/prep.py", slug, dst, slug], check=True, stdout=subprocess.DEVNULL)
 P = json.load(open(f"{dst}/public/voz/palabras.json"))["palabras"]
