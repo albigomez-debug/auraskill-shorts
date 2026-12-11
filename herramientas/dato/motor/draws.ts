@@ -1,7 +1,7 @@
 // Drawing registry for the generic "dato" shorts: name -> [canvas w, canvas h, (...args) => draw]
 import { Pen } from "./toon";
 import { bubbleDraw, textDraw, signDraw, docDraw, newsDraw, coinDraw, bottleDraw, medalDraw, flagDraw, heartDraw, exDraw, qDraw, fireDraw, smokeDraw, planeDraw, carDraw, labelDraw, appleDraw, barrelDraw, jugDraw } from "./props";
-import { burstDraw, dogDraw, pigeonDraw } from "./beasts";
+import { burstDraw, dogDraw, pigeonDraw, catDraw } from "./beasts";
 type D = [number, number, (...a: any[]) => (p: Pen) => void];
 const T = (p: Pen, s: string, x: number, y: number, px: number, col = "#1a1a1e") => { p.g.fillStyle = col; p.g.textAlign = "center"; p.g.font = `bold ${px}px 'Arial Black', Arial`; p.g.fillText(s, x, y); };
 export const FLAGS: Record<string, string[]> = { es: ["#c8202a", "#f2c84a", "#f2c84a", "#c8202a"], de: ["#1a1a1a", "#d8202a", "#f2c84a"], fr: ["#2a4ab8", "#f4f1ea", "#d8202a"], uk: ["#f4f1ea"], su: ["#c8202a"], us: ["#c8202a", "#f4f1ea", "#c8202a", "#f4f1ea", "#c8202a"], nl: ["#c8202a", "#f4f1ea", "#2a4ab8"] };
@@ -14,7 +14,7 @@ export const DRAWS: Record<string, D> = {
   coin: [256, 256, (t = "$") => coinDraw(t)],
   bottle: [256, 512, (t: string, g = "#6a8a4a") => bottleDraw(t, g)],
   medal: [256, 384, (t = "") => medalDraw(t)],
-  flag: [512, 320, (k: string) => k === "uk" ? (p: Pen) => { p.g.fillStyle = "#f4f1ea"; p.g.fillRect(16, 16, 480, 286); p.g.fillStyle = "#c8202a"; p.g.fillRect(16, 130, 480, 60); p.g.fillRect(226, 16, 60, 286); } : k === "su" ? (p: Pen) => { p.g.fillStyle = "#c8202a"; p.g.fillRect(16, 16, 480, 286); T(p, "☭", 90, 120, 90, "#f2c84a"); T(p, "CCCP", 300, 200, 70, "#f2c84a"); } : flagDraw(FLAGS[k] || FLAGS.es, k === "fr")],
+  flag: [512, 320, (k: string) => k === "se" ? (p: Pen) => { p.g.fillStyle = "#2a5ab8"; p.g.fillRect(16, 16, 480, 286); p.g.fillStyle = "#f2c84a"; p.g.fillRect(16, 130, 480, 56); p.g.fillRect(160, 16, 56, 286); } : k === "uk" ? (p: Pen) => { p.g.fillStyle = "#f4f1ea"; p.g.fillRect(16, 16, 480, 286); p.g.fillStyle = "#c8202a"; p.g.fillRect(16, 130, 480, 60); p.g.fillRect(226, 16, 60, 286); } : k === "su" ? (p: Pen) => { p.g.fillStyle = "#c8202a"; p.g.fillRect(16, 16, 480, 286); T(p, "☭", 90, 120, 90, "#f2c84a"); T(p, "CCCP", 300, 200, 70, "#f2c84a"); } : flagDraw(FLAGS[k] || FLAGS.es, k === "fr")],
   heart: [256, 256, () => heartDraw], ex: [256, 256, () => exDraw], q: [256, 256, () => qDraw],
   fire: [256, 256, (k = 0) => fireDraw(k)], smoke: [256, 256, (k = 0) => smokeDraw(k)], burst: [256, 256, (c = "#fff3b0") => burstDraw(c)],
   plane: [2000, 1400, (b = 0) => planeDraw(b)], car: [2000, 1400, (c = "#8a1e26") => carDraw(0, c)], label: [512, 160, (t: string, c: string) => labelDraw(t, c)],
@@ -52,5 +52,16 @@ export const DRAWS: Record<string, D> = {
   skull: [256, 256, () => (p: Pen) => { p.ell(128, 110, 96, 90, "#f4f1ea", 8); p.poly([[80, 170], [176, 170], [166, 236], [90, 236]], "#f4f1ea", 7); p.ell(92, 110, 24, 26, "#1a1a1e", 0); p.ell(164, 110, 24, 26, "#1a1a1e", 0); p.poly([[128, 140], [116, 166], [140, 166]], "#1a1a1e", 0); }],
   powder: [256, 256, (t = "MOMIA") => (p: Pen) => { p.poly([[50, 90], [206, 90], [196, 240], [60, 240]], "#e8dcc0", 7); p.ell(128, 90, 80, 24, "#8a6a3a", 5); T(p, t, 128, 190, 34, "#5a3a10"); }],
   tube: [384, 160, () => (p: Pen) => { p.poly([[20, 30], [300, 50], [300, 110], [20, 130]], "#c8ccd4", 7); p.poly([[300, 60], [360, 66], [360, 94], [300, 100]], "#1a1a1e", 4); p.poly([[60, 50], [240, 58], [240, 102], [60, 110]], "#7a4a2a", 0); }],
+  cat: [2000, 1400, (col = "#e8a05a", mode = "sit") => catDraw(0, mode as any, false, col)],
+  echair: [384, 512, (glow = 0) => (p: Pen) => { p.poly([[80, 40], [300, 40], [300, 290], [80, 290]], "#6a4a2a", 9); p.poly([[60, 280], [324, 280], [324, 340], [60, 340]], "#5a3a20", 8); for (const x of [80, 300]) p.line([[x, 340], [x, 500]], "#5a3a20", 20); p.poly([[150, 0], [230, 0], [230, 50], [150, 50]], "#9a9aa2", 6); p.line([[190, 0], [260, -40]], "#2a2a30", 6, false); if (glow) p.poly([[300, 60], [350, 120], [320, 130], [370, 200]], "#ffd23f", 4); }],
+  crown: [256, 192, () => (p: Pen) => { p.poly([[20, 170], [20, 40], [80, 110], [128, 20], [176, 110], [236, 40], [236, 170]], "#f2c84a", 8); for (const x of [70, 128, 186]) p.ell(x, 140, 14, 14, "#c8202a", 3); }],
+  book: [256, 320, (t = "BIBLIA") => (p: Pen) => { p.poly([[30, 20], [226, 20], [226, 300], [30, 300]], "#5a2a1a", 8); p.line([[60, 20], [60, 300]], "#3a1a10", 6, false); T(p, t, 140, 120, 34, "#e8c45a"); p.line([[110, 180], [170, 180]], "#e8c45a", 8, false); p.line([[140, 150], [140, 240]], "#e8c45a", 8, false); }],
+  page: [256, 320, () => (p: Pen) => { p.poly([[30, 20], [226, 30], [216, 300], [36, 290]], "#f4ecd4", 7); for (let k = 0; k < 7; k++) p.line([[60, 70 + k * 32], [196, 74 + k * 32]], "#8a7a6a", 4, false); }],
+  painting: [384, 320, (c = "#3a8ac8") => (p: Pen) => { p.poly([[10, 10], [374, 10], [374, 310], [10, 310]], "#c8a050", 10); p.poly([[40, 40], [344, 40], [344, 280], [40, 280]], c, 4); p.ell(130, 120, 50, 50, "#f2c84a", 0); p.poly([[40, 280], [160, 170], [260, 240], [344, 160], [344, 280]], "#4a9a3a", 0); }],
+  bust: [256, 384, () => (p: Pen) => { p.poly([[60, 300], [196, 300], [220, 370], [36, 370]], "#d8d4cc", 7); p.ell(128, 220, 80, 90, "#e8e4dc", 7); p.ell(128, 110, 64, 76, "#e8e4dc", 7); p.ell(104, 104, 8, 6, "#8a8a8a", 0); p.ell(152, 104, 8, 6, "#8a8a8a", 0); }],
+  teapot: [320, 256, (c = "#f4f1ea") => (p: Pen) => { p.ell(160, 150, 100, 80, c, 8); p.poly([[250, 130], [310, 80], [300, 100], [255, 170]], c, 6); p.ell(50, 150, 30, 40, null, 10); p.ell(160, 70, 30, 14, c, 5); }],
+  coffee: [256, 256, () => (p: Pen) => { p.poly([[50, 80], [190, 80], [170, 220], [70, 220]], "#f4f1ea", 8); p.ell(120, 86, 66, 16, "#5a3018", 4); p.ell(205, 140, 26, 34, null, 9); for (const x of [90, 130]) p.line([[x, 60], [x + 10, 30], [x, 0]], "#c8c8d0", 6, false); }],
+  rope: [512, 128, () => (p: Pen) => { for (const y of [30, 64, 98]) p.line([[10, y], [502, y]], "#c8202a", 10, false); }],
+  catnip: [256, 256, () => (p: Pen) => { p.poly([[100, 240], [156, 240], [150, 170], [106, 170]], "#cfe8ee", 5); p.poly([[60, 30], [196, 30], [170, 140], [86, 140]], "#cfe8ee", 7); p.poly([[70, 70], [186, 70], [170, 140], [86, 140]], "#9ac86a", 0); }],
   pyramid: [512, 384, () => (p: Pen) => { p.poly([[20, 370], [256, 30], [492, 370]], "#e8c878", 8); p.poly([[256, 30], [492, 370], [300, 370]], "#c8a858", 0); }],
 };
