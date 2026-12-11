@@ -5,7 +5,7 @@ SPEC = {"mark": ["¡LUCHADOR!", "Abraham Lincoln"], "cta_role": "lincoln", "cta_
    {"p": "lincoln", "x": -0.2, "e": "shout", "face": 0, "wave": 1, "s": 1.15}, {"d": "rope", "x": 0, "y": 0.6, "z": 1.6, "w": 3.0},
    {"d": "txt", "a": ["¡LUCHA!", "#ff4a3a", 120], "from": "lucha", "x": 0, "y": 3.3, "w": 1.4}]},
  {"k": "Antes", "set": "sala", "items": [
-   {"p": "lincoln", "x": -0.4, "e": "grin", "face": 1, "s": 1.2}, {"d": "label", "a": ["CASI 2 METROS", "#2a3a6a"], "from": "dos", "x": 0.3, "y": 3.2, "w": 1.5},
+   {"p": "lincoln", "x": -0.4, "e": "grin", "face": 1, "s": 1.2}, {"d": "label", "a": ["CASI 2 METROS", "#2a3a6a"], "from": "dos", "x": 0.2, "y": 3.2, "w": 1.5},
    {"d": "label", "a": ["ILLINOIS", "#8a5a2a"], "from": "Illinois", "x": 0.4, "y": 2.6, "w": 1.1}, {"p": "senor", "x": 0.8, "e": "shock", "face": -1, "fall": "pega"}]},
  {"k": "trescientos", "set": "campo", "cam": "W", "items": [
    {"p": "lincoln", "x": -0.3, "e": "laugh", "face": 1, "s": 1.15}, {"d": "txt", "a": ["~300 COMBATES", "#ffd23f", 80], "x": 0, "y": 3.2, "w": 1.8},
@@ -18,7 +18,7 @@ SPEC = {"mark": ["¡LUCHADOR!", "Abraham Lincoln"], "cta_role": "lincoln", "cta_
    {"d": "doc", "a": ["ABOLICIÓN", "", "esclavitud"], "from": "esclavitud", "x": 0.6, "y": 1.6, "z": 1.2, "w": 0.6, "pop": True}]},
  {"k": "1992", "set": "sala", "cam": "C", "items": [
    {"p": "lincoln", "x": -0.4, "e": "laugh", "face": 1}, {"d": "medal", "a": ["1992"], "x": 0.4, "y": 1.6, "z": 1.3, "w": 0.45, "pop": True},
-   {"d": "sign", "a": [["SALÓN DE LA FAMA", "LUCHA LIBRE"]], "x": 0, "y": 3.0, "z": 0.6, "w": 1.9}, {"d": "txt", "a": ["¡AL PRESIDENTE!", "#ff4a3a", 70], "from": "presidente", "x": 0, "y": 2.4, "w": 1.7}]},
+   {"d": "sign", "a": [["SALÓN DE", "LA FAMA"]], "x": 0, "y": 3.0, "z": 0.6, "w": 1.5}, {"d": "txt", "a": ["¡AL PRESIDENTE!", "#ff4a3a", 70], "from": "presidente", "x": 0, "y": 2.4, "w": 1.7}]},
  {"k": "eso", "set": "plaza", "items": [
    {"p": "lincoln", "x": -0.2, "e": "shout", "face": 0, "wave": 1, "s": 1.15}, {"d": "rope", "x": 0, "y": 0.6, "z": 1.6, "w": 3.0}]},
 ]}

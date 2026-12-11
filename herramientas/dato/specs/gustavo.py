@@ -1,4 +1,4 @@
-SPEC = {"mark": ["¿EL CAFÉ MATA?", "el experimento del rey"], "cta_role": "gemelo", "cta_set": "sala",
+SPEC = {"mark": ["¿CAFÉ?", "el experimento del rey"], "cta_role": "gemelo", "cta_set": "sala",
 "yt": {"titulo": "Un rey de Suecia quiso demostrar que el café MATA... y le salió fatal ☕ #shorts", "descripcion": "Cuenta la historia que Gustavo III de Suecia obligó a dos gemelos condenados a beber café y té a diario para demostrar que el café era veneno. Los médicos que vigilaban murieron antes, al rey lo asesinaron en 1792... y el gemelo del café sobrevivió al del té.\n\nFuente: relato del experimento del café de Gustavo III (siglo XVIII).\n\nSi te ha gustado, dale like y suscríbete para más datos curiosos.", "hashtags": ["#shorts", "#datoscuriosos", "#cafe", "#historia", "#humor"]},
 "shots": [
  {"set": "sala", "items": [

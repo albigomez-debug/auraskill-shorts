@@ -1,4 +1,4 @@
-SPEC = {"mark": ["¡TRONO ELÉCTRICO!", "Etiopía, 1890"], "cta_role": "menelik", "cta_set": "sala",
+SPEC = {"mark": ["¡TRONO!", "una silla eléctrica, Etiopía 1890"], "cta_role": "menelik", "cta_set": "sala",
 "yt": {"titulo": "Un emperador usó una silla eléctrica como TRONO ⚡ #shorts", "descripcion": "Se cuenta que Menelik II de Etiopía encargó tres sillas eléctricas en 1890, pero en Etiopía no había electricidad, así que usó una como trono. También se dice que comía páginas de la Biblia cuando enfermaba.\n\nFuente: relatos sobre Menelik II de Etiopía (1844-1913).\n\nSi te ha gustado, dale like y suscríbete para más datos curiosos.", "hashtags": ["#shorts", "#datoscuriosos", "#historia", "#humor", "#etiopia"]},
 "shots": [
  {"set": "sala", "items": [
