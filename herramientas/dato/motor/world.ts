@@ -46,6 +46,11 @@ export const ROLES: Record<string, Outfit> = {
   menelik: O({ jacket: "#2a6a3a", pants: "#f4f1ea", hat: "crown", skin: SKINS[3], beard: "#1a1a1a", cape: "#c8202a" }),
   etiope: O({ jacket: "#f4f1ea", pants: "#f4f1ea", hat: "hair", hair: "#1a1a1a", skin: SKINS[3] }),
   gemelo: O({ jacket: "#8a7a5a", pants: "#5a4a3a", hat: "hair", hair: "#8a5a2a" }),
+  napoleon: O({ jacket: "#2a3a7a", pants: "#f4f1ea", boots: "#1a1a1a", hat: "bicorne", buttons: "#e8c45a", hair: "#3a2a1a" }),
+  guardia: O({ jacket: "#1a1a2a", pants: "#1a1a2a", boots: "#1a1a1a", hat: "cap", cap: "#1a1a2a", buttons: "#e8c45a", sash: "#c8202a" }),
+  uruguayo: O({ jacket: "#7ab8e8", pants: "#1a1a1e", hat: "hair", hair: "#2a1a1a", moustache: "#2a1a1a" }),
+  argentino: O({ jacket: "#cfe6f8", pants: "#1a1a1e", hat: "hair", hair: "#2a1a1a" }),
+  astronauta: O({ jacket: "#f4f1ea", pants: "#f4f1ea", boots: "#c8c8d0", hat: "hair", hair: "#5a3a1a" }),
   egipcio: O({ jacket: "#f4f1ea", pants: "#f4f1ea", boots: "#c8a060", hat: "hair", hair: "#1a1a1a", skin: SKINS[2] }),
 };
 type Item = any;
