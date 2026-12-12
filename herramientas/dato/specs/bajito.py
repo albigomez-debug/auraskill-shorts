@@ -11,10 +11,10 @@ SPEC = {"mark": ["¡1,69 M!", "Napoleón no era bajito"], "cta_role": "napoleon"
    {"d": "flag", "a": ["fr"], "x": -0.7, "y": 2.9, "z": 0.3, "w": 0.6}, {"d": "flag", "a": ["uk"], "x": 0.7, "y": 2.9, "z": 0.3, "w": 0.6},
    {"d": "txt", "a": ["PULGADA 🇫🇷 > 🇬🇧", "#ffd23f", 80], "from": "francesa", "x": 0, "y": 2.2, "w": 1.7}, {"d": "q", "from": "pulgadas", "x": 0, "y": 1.4, "w": 0.4, "pop": True}]},
  {"k": "ingleses", "set": "sala", "items": [
-   {"p": "ingles", "x": -0.8, "e": "laugh", "face": 1}, {"d": "doc", "x": 0.0, "y": 2.2, "z": 1.0, "w": 0.6},
+   {"p": "ingles", "x": -0.8, "e": "laugh", "face": 1}, {"d": "doc", "a": ["ALTURA", "5 pies 2 pulg.", "(franceses)"], "x": 0.0, "y": 2.2, "z": 1.0, "w": 0.6},
    {"p": "napoleon", "x": 0.8, "e": "shock", "face": -1, "from": "enano"}, {"d": "txt", "a": ["¡ENANO!", "#ff4a3a", 110], "from": "enano", "x": 0, "y": 3.2, "w": 1.4}]},
  {"k": "dibujantes", "set": "calle", "items": [
-   {"d": "news", "x": 0.0, "y": 2.0, "z": 1.0, "w": 0.9}, {"p": "ingles", "x": -1.0, "e": "laugh", "face": 1},
+   {"d": "news", "a": ["LONDON NEWS", "¡NAPOLEÓN", "ENANO!"], "x": 0.0, "y": 2.0, "z": 1.0, "w": 0.9}, {"p": "ingles", "x": -1.0, "e": "laugh", "face": 1},
    {"d": "txt", "a": ["¡RABIETAS!", "#ffd23f", 100], "from": "rabietas", "x": 0, "y": 3.2, "w": 1.5}, {"d": "txt", "a": ["PROPAGANDA", "#ff4a3a", 90], "from": "propaganda", "x": 0, "y": 2.8, "w": 1.6}]},
  {"k": "guardia", "set": "plaza", "cam": "W", "items": [
    {"p": "napoleon", "x": 0.0, "e": "grin", "face": 0}, {"p": "soldado", "x": -0.9, "s": 1.25, "e": "grin", "face": 1}, {"p": "soldado", "x": 0.9, "s": 1.25, "e": "grin", "face": -1},
