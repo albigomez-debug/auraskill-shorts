@@ -18,7 +18,7 @@ SPEC = {"mark": ["¡+15 CM!", "la Torre Eiffel crece"], "cta_role": "senora", "c
    {"d": "sign", "a": [["EXPO", "1889"]], "from": "feria", "x": 0, "y": 3.4, "z": 0.2, "w": 1.4}, {"d": "txt", "a": ["SOLO 20 AÑOS", "#ff4a3a", 90], "from": "veinte", "x": -0.4, "y": 2.8, "w": 1.5}]},
  {"k": "antena", "set": "calle", "items": [
    {"d": "tower", "x": 0.0, "y": 1.8, "z": 0.4, "w": 1.3}, {"d": "tv", "from": "radio", "x": -0.9, "y": 1.0, "z": 1.1, "w": 0.6, "pop": True}, {"p": "senora", "x": 1.0, "e": "laugh", "face": -1, "wave": 1},
-   {"d": "txt", "a": ["¡SALVADA!", "#8ae86a", 110], "from": "salvo", "x": 0, "y": 3.4, "w": 1.4}]},
+   {"d": "txt", "a": ["¡SALVADA!", "#8ae86a", 110], "from": "volvio", "x": 0, "y": 3.4, "w": 1.4}]},
  {"k": "eso", "set": "calle", "items": [
    {"d": "tower", "x": 0.0, "y": 1.8, "z": 0.4, "w": 1.3}, {"d": "flag", "a": ["fr"], "x": 1.0, "y": 3.2, "z": 0.3, "w": 0.5}]},
 ]}
