@@ -1,5 +1,7 @@
 # Datos curiosos gritones: tanda diaria de 5 (para Claude)
 
+> **REGLA NUEVA (Hugo, 14/12): SIN palabrotas ni tacos de ningún tipo. Esto anula cualquier mención a "tacos suaves" en el prompt de la tarea diaria.**
+
 Hugo (habla español) quiere 5 shorts nuevos al día en YouTube, gratis y rápido. Trabaja en la rama `claude/project-thread-pedgbi` del repo albigomez-debug/auraskill-shorts.
 
 ## Pasos
