@@ -6,7 +6,7 @@ Hugo (habla español) quiere 5 shorts nuevos al día en YouTube, gratis y rápid
 1. `git pull`. Elige 5 datos curiosos REALES y verificables que NO estén en `herramientas/dato/temas_usados.txt` (temas de mucha audiencia: historia absurda, récords, animales, comida, deporte; evita muertes masivas y temas trágicos).
 2. Para cada uno crea `animados/<slug>/texto.txt` (slug corto, minúsculas, sin acentos, que no exista). Formato (copia el estilo de animados/oreja/texto.txt):
    - 7-9 líneas, ~40 s. Cada línea empieza con etiqueta gritada: gancho `{+38% +16Hz !}`, resto `{+34% +12Hz !}` o `{+32% +10Hz !}`.
-   - Línea 1 = gancho LIMPIO (sin tacos). Tacos suaves (joder, coño, hostia) a partir de la línea 2, 2-4 en total. Nada de insultos fuertes ni a colectivos.
+   - Línea 1 = gancho LIMPIO. SIN palabrotas ni tacos de ningún tipo en todo el guion (nada de joder, coño, hostia ni similares; Hugo, 14/12). Sigue gritón y gamberro, pero limpio.
    - Penúltima = bucle ("¡Por eso ...!" repitiendo el gancho). Última SIEMPRE: `{+28% +10Hz} Y si te ha gustado, dale like y suscríbete para más datos curiosos.`
    - Evita repetir la palabra clave de una toma (ver specs) antes de que empiece esa toma.
 3. Commit + push, y lanza la voz de las 5 a la vez: `gh api -X POST repos/albigomez-debug/auraskill-shorts/actions/workflows/voz.yml/dispatches -f ref=claude/project-thread-pedgbi -f "inputs[carpeta]=animados/<slug>"`.
