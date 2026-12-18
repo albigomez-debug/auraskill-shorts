@@ -19,7 +19,7 @@ SPEC = {"mark": ["¡3 mm!", "el hueso más pequeño"], "cta_role": "medico", "ct
    {"d": "label", "a": ["MARTILLO + YUNQUE + ESTRIBO", "#7ac8e8"], "from": "yunque", "x": 0, "y": 3.3, "w": 2.0},
    {"d": "burst", "from": "sonido", "x": 0.5, "y": 2.1, "z": 1.0, "w": 0.4, "pop": True}]},
  {"k": "huesitos", "set": "sala", "cam": "W", "items": [
-   {"p": "senor", "x": -0.6, "e": "sad", "face": 1}, {"d": "ex", "from": "nada", "x": 0.5, "y": 2.4, "z": 1.0, "w": 0.4, "pop": True}]},
+   {"p": "senor", "x": -0.6, "e": "nervous", "face": 1}, {"d": "ex", "from": "nada", "x": 0.5, "y": 2.4, "z": 1.0, "w": 0.4, "pop": True}]},
  {"k": "eso", "set": "sala", "cam": "C", "items": [
    {"d": "ear", "x": 0.0, "y": 1.9, "z": 0.8, "w": 0.8, "bob": 1}, {"d": "heart", "x": 0.7, "y": 2.7, "z": 1.0, "w": 0.4}]},
 ]}

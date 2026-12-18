@@ -5,7 +5,7 @@ SPEC = {"mark": ["¡10 DÍAS!", "desaparecieron en 1582"], "cta_role": "senora",
    {"p": "senor", "x": -0.7, "e": "shock", "face": 1}, {"d": "doc", "a": ["1582", "OCTUBRE"], "x": 0.6, "y": 1.9, "z": 0.8, "w": 0.6},
    {"d": "txt", "a": ["¡-10 DÍAS!", "#ff4a3a", 120], "from": "DÍAS", "x": 0, "y": 3.3, "w": 1.5}]},
  {"k": "papa", "set": "roma", "cam": "W", "items": [
-   {"p": "viejo", "x": -0.6, "e": "grin", "face": 1}, {"p": "emperador", "from": "Julio", "x": 0.8, "e": "sad", "face": -1, "pop": True},
+   {"p": "viejo", "x": -0.6, "e": "grin", "face": 1}, {"p": "emperador", "from": "Julio", "x": 0.8, "e": "nervous", "face": -1, "pop": True},
    {"d": "label", "a": ["GREGORIO XIII", "#ffd23f"], "x": 0, "y": 3.3, "w": 1.6}]},
  {"k": "desfasado", "set": "campo", "cam": "U", "items": [
    {"d": "sun", "x": 0.0, "y": 2.4, "z": 0.8, "w": 0.7, "bob": 1},
@@ -15,7 +15,7 @@ SPEC = {"mark": ["¡10 DÍAS!", "desaparecieron en 1582"], "cta_role": "senora",
    {"d": "doc", "a": ["JUEVES 4", "OCTUBRE"], "to": "viernes", "x": 0.0, "y": 1.8, "z": 0.8, "w": 0.6},
    {"d": "doc", "a": ["VIERNES 15", "OCTUBRE"], "from": "viernes", "x": 0.0, "y": 1.8, "z": 0.8, "w": 0.6, "pop": True}]},
  {"k": "acostó", "set": "sala", "cam": "W", "items": [
-   {"p": "senor", "x": -0.6, "e": "sad", "face": 1}, {"p": "senor", "from": "despertó", "x": -0.6, "e": "shock", "face": 1},
+   {"p": "senor", "x": -0.6, "e": "nervous", "face": 1}, {"p": "senor", "from": "despertó", "x": -0.6, "e": "shock", "face": 1},
    {"d": "bub", "a": ["?!"], "from": "después", "x": 0.4, "y": 2.8, "w": 0.6, "pop": True}]},
  {"k": "Teresa", "set": "roma", "items": [
    {"p": "senora", "x": -0.6, "e": "grin", "face": 1}, {"d": "doc", "a": ["15", "OCTUBRE"], "from": "fiesta", "x": 0.6, "y": 1.9, "z": 0.8, "w": 0.5, "pop": True},

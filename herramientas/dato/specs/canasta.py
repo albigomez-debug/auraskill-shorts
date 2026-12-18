@@ -10,7 +10,7 @@ SPEC = {"mark": ["¡CESTAS!", "así nació el baloncesto"], "cta_role": "futbol"
    {"d": "label", "a": ["1891", "#ffd23f"], "x": 0.6, "y": 3.0, "w": 0.9},
    {"d": "label", "a": ["JAMES NAISMITH", "#7ac8e8"], "from": "Naismith", "x": 0, "y": 3.3, "w": 1.7}]},
  {"k": "Quería", "set": "sala", "items": [
-   {"p": "nina", "x": -0.7, "e": "sad", "face": 1}, {"p": "senor", "x": 0.7, "e": "grin", "face": -1},
+   {"p": "nina", "x": -0.7, "e": "nervous", "face": 1}, {"p": "senor", "x": 0.7, "e": "grin", "face": -1},
    {"d": "txt", "a": ["¡INVIERNO!", "#a8d8f8", 110], "from": "invierno", "x": 0, "y": 3.3, "w": 1.5}]},
  {"k": "Colgó", "set": "sala", "cam": "U", "items": [
    {"d": "barrel", "x": 0.0, "y": 2.4, "z": 0.8, "w": 0.6}, {"d": "ruler", "from": "metros", "x": 0.8, "y": 1.6, "z": 0.9, "w": 0.3, "pop": True},
