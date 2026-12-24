@@ -8,7 +8,7 @@ SPEC = {"mark": ["¡MORADAS!", "las zanahorias"], "cta_role": "panadero", "cta_s
    {"d": "carrot", "a": ["#7a2a8a"], "x": -0.4, "y": 2.2, "z": 1.0, "w": 0.4, "bob": 1}, {"d": "carrot", "a": ["#f2d84a"], "from": "amarillas", "x": 0.4, "y": 2.2, "z": 1.0, "w": 0.4, "pop": True},
    {"d": "label", "a": ["MORADAS", "#7a2a8a"], "from": "moradas", "x": 0.0, "y": 3.2, "w": 1.3}]},
  {"k": "venían", "set": "campo", "cam": "W", "items": [
-   {"p": "viejo", "x": -0.6, "e": "grin", "face": 1}, {"d": "sign", "a": ["ASIA CENTRAL"], "x": 0.6, "y": 2.2, "z": 1.0, "w": 0.6}]},
+   {"p": "viejo", "x": -0.6, "e": "grin", "face": 1}, {"d": "sign", "a": [["ASIA", "CENTRAL"]], "x": 0.6, "y": 3.2, "z": 0.2, "w": 1.2}]},
  {"k": "holandeses", "set": "plaza", "cam": "M", "items": [
    {"p": "rico", "x": -0.6, "e": "laugh", "face": 1}, {"d": "flag", "a": ["nl"], "x": 0.6, "y": 2.6, "z": 1.0, "w": 0.5},
    {"d": "carrot", "a": ["#f28a2a"], "from": "naranja", "x": 0.0, "y": 2.2, "z": 1.1, "w": 0.4, "pop": True}]},
