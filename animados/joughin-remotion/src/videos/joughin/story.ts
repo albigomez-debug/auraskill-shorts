@@ -1,0 +1,22 @@
+import { kit, ShotDef, Mark, V3 } from "./kit";
+import { smooth } from "./kit";
+import { SPEC } from "./spec";
+import { SETX } from "./sets";
+export { FPS, smooth, clamp01, XFADE } from "./kit";
+export type { V3 };
+export const TOTAL = 1165;
+export const GOLD: number[] = SPEC.gold ?? [];
+const cam = (s: any): ShotDef["keys"] => {
+  const x = (SETX[s.set] ?? 0) + (s.cx ?? 0), z = s.cz ?? 1.0, a = s.a, b = s.b;
+  if (s.cta) return [{ f: a, pos: [x + 0.3, 2.4, 6.4], look: [x, 2.2, 0], fov: 50 }, { f: b, pos: [x + 0.2, 2.3, 5.4], look: [x, 2.2, 0], fov: 48, glide: true }];
+  if (s.cam === "W") return [{ f: a, pos: [x - 0.4, 2.1, z + 7.0], look: [x, 1.5, z], fov: 58 }, { f: b, pos: [x + 0.4, 2.0, z + 6.4], look: [x + 0.3, 1.5, z], fov: 56, glide: true }];
+  if (s.cam === "C") return [{ f: a, pos: [x - 0.3, 1.9, z + 4.6], look: [x, 1.4, z], fov: 52 }, { f: b, pos: [x + 0.2, 1.8, z + 3.9], look: [x, 1.45, z], fov: 50, glide: true }];
+  if (s.cam === "U") return [{ f: a, pos: [x, 0.8, z + 5.6], look: [x, 2.2, z], fov: 58 }, { f: b, pos: [x + 0.3, 0.9, z + 5.0], look: [x, 2.3, z], fov: 56, glide: true }];
+  return [{ f: a, pos: [x - 0.4, 2.0, z + 5.8], look: [x, 1.3, z], fov: 54 }, { f: b, pos: [x + 0.3, 1.8, z + 4.8], look: [x, 1.3, z], fov: 51, glide: true }];
+};
+export const SHOTS: ShotDef[] = SPEC.shots.map((s: any, i: number) => ({ id: i + 1, a: s.a, b: s.b, keys: cam(s) }));
+const K = kit(SHOTS, (SPEC.shakes ?? []).map((f: number) => ({ f, k: 0.03 })));
+export const camAt = K.camAt, layersAt = K.layersAt;
+export const dofAt = (id: number, f: number): { cInf: number; focus?: V3 } => { void f; return { cInf: SPEC.shots[id - 1]?.cam === "W" ? 0 : 10 }; };
+export const MARKS: Mark[] = SPEC.mark ? [{ a: 4, b: 75, label: SPEC.mark[0], sub: SPEC.mark[1], col: "#ffd23f", big: true }] : [];
+void smooth;
