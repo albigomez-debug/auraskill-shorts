@@ -52,6 +52,8 @@ export const ROLES: Record<string, Outfit> = {
   argentino: O({ jacket: "#cfe6f8", pants: "#1a1a1e", hat: "hair", hair: "#2a1a1a" }),
   astronauta: O({ jacket: "#f4f1ea", pants: "#f4f1ea", boots: "#c8c8d0", hat: "hair", hair: "#5a3a1a" }),
   egipcio: O({ jacket: "#f4f1ea", pants: "#f4f1ea", boots: "#c8a060", hat: "hair", hair: "#1a1a1a", skin: SKINS[2] }),
+  inca: O({ jacket: "#c8202a", pants: "#c8a060", boots: "#8a5a2a", hat: "hair", hair: "#1a1a1a", skin: SKINS[2] }),
+  corredor: O({ jacket: "#f4f1ea", pants: "#1a1a22", hat: "hair", hair: "#5a3a2a", moustache: "#5a3a2a" }),
   brasileno: O({ jacket: "#f4d020", pants: "#2a5ab8", hat: "hair", hair: "#2a1a1a", skin: SKINS[2] }),
 };
 type Item = any;
